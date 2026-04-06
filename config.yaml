@@ -1,0 +1,138 @@
+# =============================================================================
+# QuakeMigrate Pipeline Configuration
+# =============================================================================
+# Edit this file to configure all pipeline steps.
+# Run each step with: python <script>.py [--config config.yaml] [job args]
+# =============================================================================
+
+project:
+  name: "SEMPORNA"
+  work_dir: "/home/wt301/SAB_SEMPORNA"
+  email: "wt301@cam.ac.uk"
+
+# --- File paths (relative to work_dir, or absolute) ---
+paths:
+  archive:   "/home/wt301/ARCHIVE"
+  lut:       "outputs/lut"
+  stations:  "inputs/stations"
+  vmodels:   "inputs/vmodels"
+  responses: "inputs/responses"
+  runs:      "outputs/runs"
+  logs:      "logs"
+  regions_csv: "Selected_Region.csv"
+
+# =============================================================================
+# Step A: Lookup Table (LUT) generation
+# =============================================================================
+lut:
+  suffix: "1d"          # LUT filename: {RegionID}_{suffix}.LUT
+  vmodel_file: "1d.vmodel"       # relative to paths.vmodels
+  node_spacing: [1, 1, 1]        # [lon_km, lat_km, depth_km]
+
+# =============================================================================
+# Step B: Detect
+# =============================================================================
+detect:
+  start_date: "2018-03-08T00:00:00.0"
+  end_date:   "2020-01-17T00:00:00.0"
+  step_days: 7                  # days per SLURM array task
+
+  archive_format: "SeisComp3"
+  channels: "[B,H]H*"
+  resample: true
+  upfactor: 2
+  lut_decimate: [2, 2, 2]
+  timestep: 300.0                # seconds
+
+  onset:
+    position: "classic"
+    sampling_rate: 20
+    phases: ["P", "S"]
+    bandpass_filters:
+      P: [1.0, 9.99, 2]
+      S: [1.0, 9.99, 2]
+    sta_lta_windows:
+      P: [0.4, 2.0]
+      S: [0.4, 2.0]
+
+  slurm:
+    cpus_per_task: 2
+    threads: 4
+    array: "0-97%50"
+
+# =============================================================================
+# Step C: Trigger
+# =============================================================================
+trigger:
+  start_date: "2018-03-08T00:00:00.0"
+  step_days: 1                   # days per SLURM array task
+
+  marginal_window: 1.5
+  min_event_interval: 14.0
+  normalise_coalescence: true
+  smooth_coa: true
+  smoothing_params: [16, 2]
+
+  threshold_method: "mad"        # options: "static", "mad"
+  static_threshold: 1.5          # used if threshold_method == "static"
+  median_window_length: 3600.0
+  median_multiplier: 1.08
+  mad_window_length: 3600.0
+  mad_multiplier: 8.0
+
+  slurm:
+    cpus_per_task: 1
+    mem_per_cpu: "2G"
+    array: "0-686%100"
+
+# =============================================================================
+# Step D: Locate
+# =============================================================================
+locate:
+  archive_format: "SeisComp3"
+  channels: "[B,H]H*"
+  resample: true
+  upfactor: 2
+
+  response_file: "YC_MY_9G_station_FEB_20.xml"   # relative to paths.responses
+  response_params:
+    water_level: 600
+
+  amp_params:
+    signal_window: 5.0
+
+  mag_params:
+    A0: "Hutton-Boore"
+    amp_feature: "S_amp"
+    use_hyp_dist: true
+
+  onset:
+    position: "centred"
+    sampling_rate: 20
+    phases: ["P", "S"]
+    bandpass_filters:
+      P: [1.0, 9.9, 2]
+      S: [1.0, 9.9, 2]
+    sta_lta_windows:
+      P: [0.4, 2.0]
+      S: [0.4, 2.0]
+
+  marginal_window: 1.5
+  plot_event_video: false
+  plot_event_summary: true
+  write_cut_waveforms: true
+
+  slurm:
+    cpus_per_task: 2
+    mem_per_cpu: "4G"
+    threads: 2
+    events_per_task: 15          # events per array task
+    array_concurrent: 60         # max concurrent tasks
+
+# =============================================================================
+# Step E: Inspection
+# =============================================================================
+inspection:
+  reg_id: "BATU"
+  run_name: "median_8"
+  cov_threshold: 12.5            # auto-reject events above this covariance value

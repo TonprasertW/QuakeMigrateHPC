@@ -1,0 +1,2 @@
+/home/wt301/miniconda3/envs/SeismicTool/lib/python3.12/site-packages/quakemigrate/plot/event.py:159: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  fig.tight_layout(pad=1, h_pad=0)

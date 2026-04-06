@@ -1,0 +1,1431 @@
+==============================================================================================================
+==============================================================================================================
+	QuakeMigrate RUN - Path: outputs/runs/BATU - Name: BATU_median_8
+==============================================================================================================
+==============================================================================================================
+
+==============================================================================================================
+	LOCATE - Determining event location and uncertainty
+==============================================================================================================
+
+	Locating events in ./temporary/temporary_BATU_19.csv
+	Scan parameters:
+		Scan sampling rate = 20 Hz
+		Thread count       = 2
+		Marginal window    = 1.5 s
+
+	Onset parameters - using the centred STA/LTA onset
+		Onset function sampling rate = 20 Hz
+		Phase(s) = ['P', 'S']
+
+		P bandpass filter  = [1.0, 9.9, 2] (Hz, Hz, -)
+		S bandpass filter  = [1.0, 9.9, 2] (Hz, Hz, -)
+
+		P onset [STA, LTA] = [0.4, 2.0] (s, s)
+		S onset [STA, LTA] = [0.4, 2.0] (s, s)
+
+	Phase picking by fitting a 1-D Gaussian to onsets
+		MAD multiplier  = 8.0
+
+	Response removal parameters:
+		Water level  = 600
+		Remove full response (inc. FIR stages) = False
+
+	Calculating local magnitudes from Wood-Anderson corrected amplitude observations
+	    Amplitude parameters:
+		Signal window    = 5.0 s
+		Noise window     = 5.0 s
+		Noise measure    = RMS
+		Location used    = spline
+	    Magnitude parameters:
+		A0 attenuation function = Hutton-Boore
+		Use hyp distance        = True
+		Amplitude feature       = S_amp
+		Amplitude multiplier    = 1.0
+		Use weighted mean       = False
+		Noise filter            = 1.0 x
+
+==============================================================================================================
+==============================================================================================================
+	EVENT - 1 of 15 - 20180926053557300
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-26T05:35:42.319539Z - 2018-09-26T05:37:53.569539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-26T05:35:42.298393Z - 2018-09-26T05:37:53.568393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-26T05:35:42.298393Z - 2018-09-26T05:37:53.568393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-26T05:35:42.298393Z - 2018-09-26T05:37:53.568393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-26T05:35:42.319539Z - 2018-09-26T05:37:53.569539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-26T05:35:42.298393Z - 2018-09-26T05:37:53.568393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-26T05:35:42.319538Z - 2018-09-26T05:37:53.569538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-26T05:35:42.298393Z - 2018-09-26T05:37:53.568393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-26T05:35:42.321860Z - 2018-09-26T05:37:53.571860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..HHE | 2018-09-26T05:35:42.300001Z - 2018-09-26T05:37:53.570001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-26T05:35:42.303130Z - 2018-09-26T05:37:53.573130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-26T05:35:42.319538Z - 2018-09-26T05:37:53.569538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.KNM..BHE | 2018-09-26T05:35:42.299999Z - 2018-09-26T05:37:53.549999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-26T05:35:42.319539Z - 2018-09-26T05:37:53.569539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-26T05:35:42.321860Z - 2018-09-26T05:37:53.571860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-26T05:35:42.321860Z - 2018-09-26T05:37:53.571860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-26T05:35:42.319538Z - 2018-09-26T05:37:53.569538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-26T05:35:42.298393Z - 2018-09-26T05:37:53.568393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 4.516052 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for SBA6.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for SBA6.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.535124 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 2.209731 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for SBA6.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for SBA6.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 15.376971 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.453622 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.825734 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.024926 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 2 of 15 - 20180926162558550
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-26T16:25:43.569539Z - 2018-09-26T16:27:54.819539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-26T16:25:43.548393Z - 2018-09-26T16:27:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHN | 2018-09-26T16:25:43.549999Z - 2018-09-26T16:27:54.819999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-26T16:25:43.548393Z - 2018-09-26T16:27:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHZ | 2018-09-26T16:25:43.549999Z - 2018-09-26T16:27:54.819999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-26T16:25:43.548393Z - 2018-09-26T16:27:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-26T16:25:43.569539Z - 2018-09-26T16:27:54.819539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-26T16:25:43.548393Z - 2018-09-26T16:27:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-26T16:25:43.569538Z - 2018-09-26T16:27:54.819538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-26T16:25:43.548393Z - 2018-09-26T16:27:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-26T16:25:43.571860Z - 2018-09-26T16:27:54.821860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-09-26T16:25:43.549999Z - 2018-09-26T16:27:54.819999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SGM..HHE | 2018-09-26T16:25:43.549999Z - 2018-09-26T16:27:54.819999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-26T16:25:43.553130Z - 2018-09-26T16:27:54.823130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-26T16:25:43.569538Z - 2018-09-26T16:27:54.819538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-26T16:25:43.569539Z - 2018-09-26T16:27:54.819539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-26T16:25:43.571860Z - 2018-09-26T16:27:54.821860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-26T16:25:43.571860Z - 2018-09-26T16:27:54.821860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-26T16:25:43.569538Z - 2018-09-26T16:27:54.819538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-26T16:25:43.548393Z - 2018-09-26T16:27:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.213000 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for SBA6.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for SBA6.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 6.965122 seconds.
+	Event 20180926162558550 is outside marginal window.
+	Define more realistic error - the marginal window should be an estimate of overall uncertainty
+	determined from expected spatial uncertainty and uncertainty in the seismic velocity model.
+
+==============================================================================================================
+==============================================================================================================
+	EVENT - 3 of 15 - 20180926175600050
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-26T17:55:45.069539Z - 2018-09-26T17:57:56.319539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-26T17:55:45.048393Z - 2018-09-26T17:57:56.318393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHN | 2018-09-26T17:55:45.049999Z - 2018-09-26T17:57:56.319999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-26T17:55:45.048393Z - 2018-09-26T17:57:56.318393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHZ | 2018-09-26T17:55:45.049999Z - 2018-09-26T17:57:56.319999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-26T17:55:45.048393Z - 2018-09-26T17:57:56.318393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-26T17:55:45.069539Z - 2018-09-26T17:57:56.319539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-26T17:55:45.048393Z - 2018-09-26T17:57:56.318393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-26T17:55:45.069538Z - 2018-09-26T17:57:56.319538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-26T17:55:45.048393Z - 2018-09-26T17:57:56.318393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-26T17:55:45.071860Z - 2018-09-26T17:57:56.321860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-09-26T17:55:45.049999Z - 2018-09-26T17:57:56.319999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SGM..HHE | 2018-09-26T17:55:45.049999Z - 2018-09-26T17:57:56.319999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-26T17:55:45.053130Z - 2018-09-26T17:57:56.323130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-26T17:55:45.069538Z - 2018-09-26T17:57:56.319538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-26T17:55:45.069539Z - 2018-09-26T17:57:56.319539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-26T17:55:45.071860Z - 2018-09-26T17:57:56.321860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-26T17:55:45.071860Z - 2018-09-26T17:57:56.321860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-26T17:55:45.069538Z - 2018-09-26T17:57:56.319538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-26T17:55:45.048393Z - 2018-09-26T17:57:56.318393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 0.938717 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for SBA6.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for SBA6.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.350051 seconds.
+	Determining event location and uncertainty...
+	 !!!! Spline error: interpolation window crosses edge of grid !!!!
+			Gridded Location returned
+                     Elapsed time: 6.690588 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for SBA6.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for SBA6.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 15.360989 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.701850 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.638333 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.016901 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 4 of 15 - 20180927111641850
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-27T11:16:26.869539Z - 2018-09-27T11:18:38.119539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-27T11:16:26.848393Z - 2018-09-27T11:18:38.118393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHN | 2018-09-27T11:16:26.850001Z - 2018-09-27T11:18:38.120001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-27T11:16:26.848393Z - 2018-09-27T11:18:38.118393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHZ | 2018-09-27T11:16:26.850001Z - 2018-09-27T11:18:38.120001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-09-27T11:16:26.849999Z - 2018-09-27T11:18:38.119999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-27T11:16:26.848393Z - 2018-09-27T11:18:38.118393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-27T11:16:26.869539Z - 2018-09-27T11:18:38.119539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-27T11:16:26.848393Z - 2018-09-27T11:18:38.118393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-27T11:16:26.869538Z - 2018-09-27T11:18:38.119538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-27T11:16:26.848393Z - 2018-09-27T11:18:38.118393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-27T11:16:26.871860Z - 2018-09-27T11:18:38.121860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-09-27T11:16:26.849999Z - 2018-09-27T11:18:38.119999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SGM..HHE | 2018-09-27T11:16:26.850001Z - 2018-09-27T11:18:38.120001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-27T11:16:26.853130Z - 2018-09-27T11:18:38.123130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-27T11:16:26.869538Z - 2018-09-27T11:18:38.119538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-27T11:16:26.869539Z - 2018-09-27T11:18:38.119539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-27T11:16:26.871860Z - 2018-09-27T11:18:38.121860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-27T11:16:26.871860Z - 2018-09-27T11:18:38.121860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-27T11:16:26.869538Z - 2018-09-27T11:18:38.119538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-27T11:16:26.848393Z - 2018-09-27T11:18:38.118393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 2.171145 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 8.271588 seconds.
+	Determining event location and uncertainty...
+	 !!!! Spline error: interpolation window crosses edge of grid !!!!
+			Gridded Location returned
+                     Elapsed time: 2.234766 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 17.614668 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.934940 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.344158 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.018410 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 5 of 15 - 20180927121758550
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-27T12:17:43.569539Z - 2018-09-27T12:19:54.819539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-27T12:17:43.548393Z - 2018-09-27T12:19:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHN | 2018-09-27T12:17:43.550001Z - 2018-09-27T12:19:54.820001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-27T12:17:43.548393Z - 2018-09-27T12:19:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHZ | 2018-09-27T12:17:43.550001Z - 2018-09-27T12:19:54.820001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-09-27T12:17:43.549999Z - 2018-09-27T12:19:54.819999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-27T12:17:43.548393Z - 2018-09-27T12:19:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-27T12:17:43.569539Z - 2018-09-27T12:19:54.819539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-27T12:17:43.548393Z - 2018-09-27T12:19:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-27T12:17:43.569538Z - 2018-09-27T12:19:54.819538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-27T12:17:43.548393Z - 2018-09-27T12:19:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-27T12:17:43.571860Z - 2018-09-27T12:19:54.821860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-09-27T12:17:43.549999Z - 2018-09-27T12:19:54.819999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SGM..HHE | 2018-09-27T12:17:43.550001Z - 2018-09-27T12:19:54.820001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-27T12:17:43.553130Z - 2018-09-27T12:19:54.823130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-27T12:17:43.569538Z - 2018-09-27T12:19:54.819538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-27T12:17:43.569539Z - 2018-09-27T12:19:54.819539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-27T12:17:43.571860Z - 2018-09-27T12:19:54.821860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-27T12:17:43.571860Z - 2018-09-27T12:19:54.821860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-27T12:17:43.569538Z - 2018-09-27T12:19:54.819538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-27T12:17:43.548393Z - 2018-09-27T12:19:54.818393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 2.262351 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.519118 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 2.228814 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 17.203877 seconds.
+	Calculating magnitude...
+                     Elapsed time: 3.146221 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.782539 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.017500 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 6 of 15 - 20180928110809700
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-28T11:07:54.719539Z - 2018-09-28T11:10:05.969539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-28T11:07:54.698393Z - 2018-09-28T11:10:05.968393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-28T11:07:54.698393Z - 2018-09-28T11:10:05.968393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-09-28T11:07:54.699999Z - 2018-09-28T11:10:05.969999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-28T11:07:54.698393Z - 2018-09-28T11:10:05.968393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-28T11:07:54.719539Z - 2018-09-28T11:10:05.969539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-28T11:07:54.698393Z - 2018-09-28T11:10:05.968393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-28T11:07:54.719538Z - 2018-09-28T11:10:05.969538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-28T11:07:54.698393Z - 2018-09-28T11:10:05.968393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-28T11:07:54.721860Z - 2018-09-28T11:10:05.971860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..HHE | 2018-09-28T11:07:54.700001Z - 2018-09-28T11:10:05.970001Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-28T11:07:54.703130Z - 2018-09-28T11:10:05.973130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-28T11:07:54.719538Z - 2018-09-28T11:10:05.969538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-28T11:07:54.719539Z - 2018-09-28T11:10:05.969539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-28T11:07:54.721860Z - 2018-09-28T11:10:05.971860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-28T11:07:54.721860Z - 2018-09-28T11:10:05.971860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-28T11:07:54.719538Z - 2018-09-28T11:10:05.969538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-28T11:07:54.698393Z - 2018-09-28T11:10:05.968393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.686835 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.901067 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 1.950897 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 17.581643 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.969662 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.873638 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.018528 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 7 of 15 - 20180930155907250
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-30T15:58:52.269539Z - 2018-09-30T16:01:03.519539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-30T15:58:52.248393Z - 2018-09-30T16:01:03.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-30T15:58:52.248393Z - 2018-09-30T16:01:03.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-09-30T15:59:58.959999Z - 2018-09-30T16:01:03.519999Z | 100.0 Hz, 6457 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-30T15:58:52.248393Z - 2018-09-30T16:01:03.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..BHZ | 2018-09-30T15:58:52.249999Z - 2018-09-30T16:01:03.499999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-30T15:58:52.269539Z - 2018-09-30T16:01:03.519539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-30T15:58:52.248393Z - 2018-09-30T16:01:03.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-30T15:58:52.269538Z - 2018-09-30T16:01:03.519538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-30T15:58:52.248393Z - 2018-09-30T16:01:03.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-30T15:58:52.271860Z - 2018-09-30T16:01:03.521860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-09-30T15:58:52.249999Z - 2018-09-30T16:01:03.499999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-09-30T15:59:59.939999Z - 2018-09-30T16:01:03.519999Z | 100.0 Hz, 6359 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-30T15:58:52.253130Z - 2018-09-30T16:01:03.523130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-30T15:58:52.269538Z - 2018-09-30T16:01:03.519538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-30T15:58:52.269539Z - 2018-09-30T16:01:03.519539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-30T15:58:52.271860Z - 2018-09-30T16:01:03.521860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-30T15:58:52.271860Z - 2018-09-30T16:01:03.521860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-30T15:58:52.269538Z - 2018-09-30T16:01:03.519538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-30T15:58:52.248393Z - 2018-09-30T16:01:03.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.248101 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.230287 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 2.065809 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 17.235535 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.819984 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.638100 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.017805 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 8 of 15 - 20180930164214250
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-09-30T16:41:59.269539Z - 2018-09-30T16:44:10.519539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-09-30T16:41:59.248393Z - 2018-09-30T16:44:10.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-09-30T16:41:59.248393Z - 2018-09-30T16:44:10.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-09-30T16:41:59.249999Z - 2018-09-30T16:44:10.519999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-09-30T16:41:59.248393Z - 2018-09-30T16:44:10.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..BHZ | 2018-09-30T16:41:59.249999Z - 2018-09-30T16:44:10.499999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-09-30T16:41:59.269539Z - 2018-09-30T16:44:10.519539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-09-30T16:41:59.248393Z - 2018-09-30T16:44:10.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-09-30T16:41:59.269538Z - 2018-09-30T16:44:10.519538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-09-30T16:41:59.248393Z - 2018-09-30T16:44:10.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-09-30T16:41:59.271860Z - 2018-09-30T16:44:10.521860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-09-30T16:41:59.249999Z - 2018-09-30T16:44:10.499999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-09-30T16:41:59.249999Z - 2018-09-30T16:44:10.519999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-09-30T16:41:59.253130Z - 2018-09-30T16:44:10.523130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-09-30T16:41:59.269538Z - 2018-09-30T16:44:10.519538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-09-30T16:41:59.269539Z - 2018-09-30T16:44:10.519539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-09-30T16:41:59.271860Z - 2018-09-30T16:44:10.521860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-09-30T16:41:59.271860Z - 2018-09-30T16:44:10.521860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-09-30T16:41:59.269538Z - 2018-09-30T16:44:10.519538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-09-30T16:41:59.248393Z - 2018-09-30T16:44:10.518393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.286109 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.298754 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 1.902491 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 16.911507 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.771585 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.777272 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.017215 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 9 of 15 - 20181001054712100
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-10-01T05:46:57.119539Z - 2018-10-01T05:49:08.369539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-10-01T05:46:57.098393Z - 2018-10-01T05:49:08.368393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-10-01T05:46:57.098393Z - 2018-10-01T05:49:08.368393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-10-01T05:46:57.099999Z - 2018-10-01T05:49:08.369999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-10-01T05:46:57.098393Z - 2018-10-01T05:49:08.368393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..BHZ | 2018-10-01T05:46:57.099999Z - 2018-10-01T05:49:08.349999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-10-01T05:46:57.119539Z - 2018-10-01T05:49:08.369539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-10-01T05:46:57.098393Z - 2018-10-01T05:49:08.368393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-10-01T05:46:57.119538Z - 2018-10-01T05:49:08.369538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-10-01T05:46:57.098393Z - 2018-10-01T05:49:08.368393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-10-01T05:46:57.121860Z - 2018-10-01T05:49:08.371860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-10-01T05:46:57.099999Z - 2018-10-01T05:49:08.349999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-10-01T05:46:57.099999Z - 2018-10-01T05:49:08.369999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-10-01T05:46:57.103130Z - 2018-10-01T05:49:08.373130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-10-01T05:46:57.119538Z - 2018-10-01T05:49:08.369538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-10-01T05:46:57.119539Z - 2018-10-01T05:49:08.369539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-10-01T05:46:57.121860Z - 2018-10-01T05:49:08.371860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-10-01T05:46:57.121860Z - 2018-10-01T05:49:08.371860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-10-01T05:46:57.119538Z - 2018-10-01T05:49:08.369538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-10-01T05:46:57.098393Z - 2018-10-01T05:49:08.368393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.132116 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.821439 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 1.880422 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 16.919339 seconds.
+	Calculating magnitude...
+                     Elapsed time: 3.177398 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.657183 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.017541 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 10 of 15 - 20181001093537650
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-10-01T09:35:22.669539Z - 2018-10-01T09:37:33.919539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-10-01T09:35:22.648393Z - 2018-10-01T09:37:33.918393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-10-01T09:35:22.648393Z - 2018-10-01T09:37:33.918393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-10-01T09:35:22.649999Z - 2018-10-01T09:37:33.919999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-10-01T09:35:22.648393Z - 2018-10-01T09:37:33.918393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..BHZ | 2018-10-01T09:35:22.649999Z - 2018-10-01T09:37:33.899999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-10-01T09:35:22.669539Z - 2018-10-01T09:37:33.919539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-10-01T09:35:22.648393Z - 2018-10-01T09:37:33.918393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-10-01T09:35:22.669538Z - 2018-10-01T09:37:33.919538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-10-01T09:35:22.648393Z - 2018-10-01T09:37:33.918393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-10-01T09:35:22.671860Z - 2018-10-01T09:37:33.921860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-10-01T09:35:22.649999Z - 2018-10-01T09:37:33.899999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-10-01T09:35:22.649999Z - 2018-10-01T09:37:33.919999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-10-01T09:35:22.653130Z - 2018-10-01T09:37:33.923130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-10-01T09:35:22.669538Z - 2018-10-01T09:37:33.919538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-10-01T09:35:22.669539Z - 2018-10-01T09:37:33.919539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-10-01T09:35:22.671860Z - 2018-10-01T09:37:33.921860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-10-01T09:35:22.671860Z - 2018-10-01T09:37:33.921860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-10-01T09:35:22.669538Z - 2018-10-01T09:37:33.919538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-10-01T09:35:22.648393Z - 2018-10-01T09:37:33.918393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.149611 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.863577 seconds.
+	Determining event location and uncertainty...
+	 !!!! Spline error: interpolation window crosses edge of grid !!!!
+			Gridded Location returned
+                     Elapsed time: 1.994894 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 17.788973 seconds.
+	Calculating magnitude...
+                     Elapsed time: 3.129448 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.837175 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.018594 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 11 of 15 - 20181002210819400
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-10-02T21:08:04.419539Z - 2018-10-02T21:10:15.669539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-10-02T21:08:04.398393Z - 2018-10-02T21:10:15.668393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-10-02T21:08:04.398393Z - 2018-10-02T21:10:15.668393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-10-02T21:08:04.398393Z - 2018-10-02T21:10:15.668393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-10-02T21:08:04.419539Z - 2018-10-02T21:10:15.669539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-10-02T21:08:04.398393Z - 2018-10-02T21:10:15.668393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-10-02T21:08:04.419538Z - 2018-10-02T21:10:15.669538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-10-02T21:08:04.398393Z - 2018-10-02T21:10:15.668393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-10-02T21:08:04.421860Z - 2018-10-02T21:10:15.671860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-10-02T21:08:04.399999Z - 2018-10-02T21:10:15.649999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-10-02T21:08:04.403130Z - 2018-10-02T21:10:15.673130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-10-02T21:08:04.419538Z - 2018-10-02T21:10:15.669538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-10-02T21:08:04.419539Z - 2018-10-02T21:10:15.669539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-10-02T21:08:04.421860Z - 2018-10-02T21:10:15.671860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-10-02T21:08:04.421860Z - 2018-10-02T21:10:15.671860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-10-02T21:08:04.419538Z - 2018-10-02T21:10:15.669538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-10-02T21:08:04.398393Z - 2018-10-02T21:10:15.668393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.221232 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.541440 seconds.
+	Event 20181002210819400 is outside marginal window.
+	Define more realistic error - the marginal window should be an estimate of overall uncertainty
+	determined from expected spatial uncertainty and uncertainty in the seismic velocity model.
+
+==============================================================================================================
+==============================================================================================================
+	EVENT - 12 of 15 - 20181002232216200
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-10-02T23:22:01.219539Z - 2018-10-02T23:24:12.469539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-10-02T23:22:01.198393Z - 2018-10-02T23:24:12.468393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-10-02T23:22:01.198393Z - 2018-10-02T23:24:12.468393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-10-02T23:22:01.198393Z - 2018-10-02T23:24:12.468393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-10-02T23:22:01.219539Z - 2018-10-02T23:24:12.469539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-10-02T23:22:01.198393Z - 2018-10-02T23:24:12.468393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-10-02T23:22:01.219538Z - 2018-10-02T23:24:12.469538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-10-02T23:22:01.198393Z - 2018-10-02T23:24:12.468393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-10-02T23:22:01.221860Z - 2018-10-02T23:24:12.471860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-10-02T23:22:01.199999Z - 2018-10-02T23:24:12.449999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-10-02T23:22:01.203130Z - 2018-10-02T23:24:12.473130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-10-02T23:22:01.219538Z - 2018-10-02T23:24:12.469538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-10-02T23:22:01.219539Z - 2018-10-02T23:24:12.469539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-10-02T23:22:01.221860Z - 2018-10-02T23:24:12.471860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-10-02T23:22:01.221860Z - 2018-10-02T23:24:12.471860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-10-02T23:22:01.219538Z - 2018-10-02T23:24:12.469538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-10-02T23:22:01.198393Z - 2018-10-02T23:24:12.468393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.146160 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.284440 seconds.
+	Determining event location and uncertainty...
+	 !!!! Spline error: interpolation window crosses edge of grid !!!!
+			Gridded Location returned
+                     Elapsed time: 1.675385 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 17.796528 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.657554 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 10.084141 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.017078 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 13 of 15 - 20181003021600950
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-10-03T02:15:45.969539Z - 2018-10-03T02:17:57.219539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-10-03T02:15:45.948393Z - 2018-10-03T02:17:57.218393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-10-03T02:15:45.948393Z - 2018-10-03T02:17:57.218393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-10-03T02:15:45.948393Z - 2018-10-03T02:17:57.218393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-10-03T02:15:45.969539Z - 2018-10-03T02:17:57.219539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-10-03T02:15:45.948393Z - 2018-10-03T02:17:57.218393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-10-03T02:15:45.969538Z - 2018-10-03T02:17:57.219538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-10-03T02:15:45.948393Z - 2018-10-03T02:17:57.218393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-10-03T02:15:45.971860Z - 2018-10-03T02:17:57.221860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-10-03T02:15:45.949999Z - 2018-10-03T02:17:57.199999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-10-03T02:15:45.953130Z - 2018-10-03T02:17:57.223130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-10-03T02:15:45.969538Z - 2018-10-03T02:17:57.219538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-10-03T02:15:45.969539Z - 2018-10-03T02:17:57.219539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-10-03T02:15:45.971860Z - 2018-10-03T02:17:57.221860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-10-03T02:15:45.971860Z - 2018-10-03T02:17:57.221860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-10-03T02:15:45.969538Z - 2018-10-03T02:17:57.219538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-10-03T02:15:45.948393Z - 2018-10-03T02:17:57.218393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.050348 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 7.194119 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 1.876389 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 17.014212 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.479532 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 10.071558 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.019722 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 14 of 15 - 20181003194504000
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-10-03T19:44:49.019539Z - 2018-10-03T19:47:00.269539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-10-03T19:44:48.998393Z - 2018-10-03T19:47:00.268393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-10-03T19:44:48.998393Z - 2018-10-03T19:47:00.268393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-10-03T19:44:48.998393Z - 2018-10-03T19:47:00.268393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-10-03T19:44:49.019539Z - 2018-10-03T19:47:00.269539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SGM..BHN | 2018-10-03T19:44:48.999999Z - 2018-10-03T19:47:00.249999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-10-03T19:44:48.998393Z - 2018-10-03T19:47:00.268393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-10-03T19:44:49.019538Z - 2018-10-03T19:47:00.269538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-10-03T19:44:48.998393Z - 2018-10-03T19:47:00.268393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-10-03T19:44:49.021860Z - 2018-10-03T19:47:00.271860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-10-03T19:44:48.999999Z - 2018-10-03T19:47:00.249999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-10-03T19:44:49.003130Z - 2018-10-03T19:47:00.273130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-10-03T19:44:49.019538Z - 2018-10-03T19:47:00.269538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-10-03T19:44:49.019539Z - 2018-10-03T19:47:00.269539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-10-03T19:44:49.021860Z - 2018-10-03T19:47:00.271860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-10-03T19:44:49.021860Z - 2018-10-03T19:47:00.271860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-10-03T19:44:49.019538Z - 2018-10-03T19:47:00.269538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-10-03T19:44:48.998393Z - 2018-10-03T19:47:00.268393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.161195 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 6.943852 seconds.
+	Determining event location and uncertainty...
+	 !!!! Spline error: interpolation window crosses edge of grid !!!!
+			Gridded Location returned
+                     Elapsed time: 1.777635 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 16.558421 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.580152 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 9.589578 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.015438 seconds.
+==============================================================================================================
+==============================================================================================================
+	EVENT - 15 of 15 - 20181006065426600
+==============================================================================================================
+	Reading waveform data...
+Trace
+	MY.SPM..BHE | 2018-10-06T06:54:11.619539Z - 2018-10-06T06:56:22.869539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.SPM..HHN | 2018-10-06T06:54:11.598393Z - 2018-10-06T06:56:22.868393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SGM..HHN | 2018-10-06T06:54:11.599999Z - 2018-10-06T06:56:22.869999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHZ | 2018-10-06T06:54:11.598393Z - 2018-10-06T06:56:22.868393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.KNM..HHN | 2018-10-06T06:54:11.599999Z - 2018-10-06T06:56:22.869999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHN | 2018-10-06T06:54:11.598393Z - 2018-10-06T06:56:22.868393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.SPM..BHZ | 2018-10-06T06:54:11.619539Z - 2018-10-06T06:56:22.869539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.KNM..HHE | 2018-10-06T06:54:11.599999Z - 2018-10-06T06:56:22.869999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.LDM..HHE | 2018-10-06T06:54:11.598393Z - 2018-10-06T06:56:22.868393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.LDM..BHZ | 2018-10-06T06:54:11.619538Z - 2018-10-06T06:56:22.869538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHE | 2018-10-06T06:54:11.598393Z - 2018-10-06T06:56:22.868393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+Trace
+	MY.DVM..BHN | 2018-10-06T06:54:11.621860Z - 2018-10-06T06:56:22.871860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.SGM..BHE | 2018-10-06T06:54:11.599999Z - 2018-10-06T06:56:22.849999Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.KNM..HHZ | 2018-10-06T06:54:11.599999Z - 2018-10-06T06:56:22.869999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.SGM..HHE | 2018-10-06T06:54:11.599999Z - 2018-10-06T06:56:22.869999Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.000001 s shift to timing.
+Trace
+	MY.DVM..HHZ | 2018-10-06T06:54:11.603130Z - 2018-10-06T06:56:22.873130Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying -0.003130 s shift to timing.
+Trace
+	MY.LDM..BHE | 2018-10-06T06:54:11.619538Z - 2018-10-06T06:56:22.869538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..BHN | 2018-10-06T06:54:11.619539Z - 2018-10-06T06:56:22.869539Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019539 s shift to timing.
+Trace
+	MY.DVM..BHZ | 2018-10-06T06:54:11.621860Z - 2018-10-06T06:56:22.871860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.DVM..BHE | 2018-10-06T06:54:11.621860Z - 2018-10-06T06:56:22.871860Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.021860 s shift to timing.
+Trace
+	MY.LDM..BHN | 2018-10-06T06:54:11.619538Z - 2018-10-06T06:56:22.869538Z | 20.0 Hz, 2626 samples
+has off-sample data. Applying -0.019538 s shift to timing.
+Trace
+	MY.SPM..HHZ | 2018-10-06T06:54:11.598393Z - 2018-10-06T06:56:22.868393Z | 100.0 Hz, 13128 samples
+has off-sample data. Applying +0.001607 s shift to timing.
+                     Elapsed time: 1.087806 seconds.
+	Computing 4-D coalescence function...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+                     Elapsed time: 6.497716 seconds.
+	Determining event location and uncertainty...
+                     Elapsed time: 1.694684 seconds.
+	Making phase picks...
+		No P onset for TSM.
+		No P onset for BERA.
+		No P onset for LBWN.
+		No P onset for NUNU.
+		No S onset for TSM.
+		No S onset for BERA.
+		No S onset for LBWN.
+		No S onset for NUNU.
+		Plotting picks...
+                     Elapsed time: 16.736057 seconds.
+	Calculating magnitude...
+                     Elapsed time: 2.276402 seconds.
+	Plotting event summary figure...
+                     Elapsed time: 8.679850 seconds.
+	Saving raw cut waveforms...
+                     Elapsed time: 0.015986 seconds.
+==============================================================================================================
+==============================================================================================================

@@ -1,0 +1,44 @@
+==============================================================================================================
+==============================================================================================================
+	QuakeMigrate RUN - Path: outputs/runs/BATU - Name: BATU_median_8
+==============================================================================================================
+==============================================================================================================
+
+==============================================================================================================
+	TRIGGER - Triggering events from .scanmseed
+==============================================================================================================
+
+	Triggering events from 2019-02-22T00:00:00.000000Z to 2019-02-23T00:00:00.000000Z
+
+	Trigger parameters:
+		Pre/post pad = 120.0 s
+		Marginal window = 1.5 s
+		Minimum event interval  = 14.0 s
+
+		Triggering from the normalised maximum coalescence trace.
+
+		Trigger threshold method: mad
+		MAD Window     = 3600.0
+		MAD Multiplier = 8.0
+
+		Applying gaussian smoothing to the coalescence trace.
+		Gaussian kernel sigma = 0.2 s
+		Gaussian kernel truncated at 4.0 standard deviations.
+
+==============================================================================================================
+	Reading in .scanmseed...
+	    ...from 2019-02-21T23:58:00.000000Z - 2019-02-23T00:02:00.000000Z.
+
+	Applying smoothing...
+
+	Triggering events...
+
+		0 event(s) triggered within the specified region between 2019-02-22T00:00:00.000000Z 
+		and 2019-02-22T23:59:59.950000Z
+
+	Writing triggered events to file...
+                     Elapsed time: 0.001945 seconds.
+
+	Plotting trigger summary...
+                     Elapsed time: 13.253063 seconds.
+==============================================================================================================

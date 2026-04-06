@@ -1,0 +1,4 @@
+RegionID,minLon,maxLon,minLat,maxLat,Label,minLon_Detect,maxLon_Detect,minLat_Detect,maxLat_Detect,minDepth,maxDepth
+BATU,117.0,118.2,3.4,4.4,3,116.7,118.5,3.1,4.7,-1.0,35
+#SEMPORNA,117.8,118.5,4.6,5.2,3,117.5,118.8,4.3,5.5,-1.0,35
+
